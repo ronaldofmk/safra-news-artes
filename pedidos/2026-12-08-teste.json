@@ -14,14 +14,13 @@
         "Projeto Sal da Terra, com a Embrapa"
       ],
       "fonte": "Governo da Paraíba / Embrapa",
-      "foto_busca": "Cabaceiras Paraíba",
+      "foto_busca": "dessalinizador",
       "foto_busca_alternativas": [
-        "Cariri paraibano",
-        "Lajedo de Pai Mateus",
-        "caatinga Paraíba",
-        "Sumé Paraíba"
-      ],
-      "foto_escolha": 3
+        "Programa Água Doce",
+        "dessalinização semiárido",
+        "dessalinizador Paraíba",
+        "reverse osmosis desalination plant"
+      ]
     },
     {
       "id": "clima-dezembro-nordeste",
@@ -45,5 +44,5 @@
       "foto_escolha": 5
     }
   ],
-  "revisao": 2
+  "revisao": 3
 }
