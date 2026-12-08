@@ -1,0 +1,19 @@
+{
+  "arroba": "@safranews",
+  "posts": [
+    {"id": "inovacao-agua-salobra-cariri", "categoria": "inovacao", "data": "13/12/2026",
+     "titulo": "Água salobra vira produção de alimentos no Cariri",
+     "numero": "1ª", "legenda_numero": "unidade de agricultura biossalina",
+     "itens": ["Inaugurada em Sumé (PB) no dia 4/12", "Usa a água dos dessalinizadores", "Projeto Sal da Terra, com a Embrapa"],
+     "fonte": "Governo da Paraíba / Embrapa",
+     "foto_busca": "Cariri paraibano caatinga",
+     "foto_busca_alternativas": ["Sumé Paraíba", "Cabaceiras Paraíba", "caatinga Paraíba"]},
+    {"id": "clima-dezembro-nordeste", "categoria": "clima", "data": "09/12/2026",
+     "titulo": "Dezembro quente e com pouca chuva no Nordeste",
+     "numero": "40 °C", "legenda_numero": "máximas previstas no sertão",
+     "itens": ["El Niño perto do pico de intensidade", "Chuva abaixo da média na BA, MA e PI", "Pouca chuva, concentrada no litoral"],
+     "fonte": "INMET / Climatempo",
+     "foto_busca": "sertão seca caatinga",
+     "foto_busca_alternativas": ["caatinga drought Brazil", "açude seco Nordeste"]}
+  ]
+}

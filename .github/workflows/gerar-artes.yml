@@ -1,0 +1,60 @@
+name: Gerar artes Safra News
+
+on:
+  push:
+    paths:
+      - "pedidos/**.json"
+  workflow_dispatch:
+    inputs:
+      pedido:
+        description: "Arquivo de pedido (ex.: pedidos/2026-12-08-teste.json)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gerar-artes
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependências
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji
+          pip install -q playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Descobrir pedidos novos
+        id: pedidos
+        run: |
+          if [ -n "${{ github.event.inputs.pedido }}" ]; then
+            echo "lista=${{ github.event.inputs.pedido }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "lista=$(git diff --name-only HEAD~1 HEAD -- 'pedidos/*.json' | tr '\n' ' ')" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Gerar artes
+        run: |
+          for pedido in ${{ steps.pedidos.outputs.lista }}; do
+            nome=$(basename "$pedido" .json)
+            python modelo/gerar_artes.py "$pedido" "artes/$nome"
+          done
+
+      - name: Salvar artes no repositório
+        run: |
+          git config user.name "safra-news-bot"
+          git config user.email "safra-news-bot@users.noreply.github.com"
+          git add artes
+          git diff --cached --quiet || git commit -m "Artes geradas: ${{ steps.pedidos.outputs.lista }}"
+          git pull --rebase -q && git push
