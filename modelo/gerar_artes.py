@@ -42,14 +42,15 @@ def limpar_html(t):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", t or "")).strip()
 
 
-def buscar_commons(termo):
-    """Procura no Wikimedia Commons uma foto horizontal com licença livre. Devolve (bytes, crédito, página)."""
+def buscar_commons(termo, limite=9):
+    """Procura no Wikimedia Commons fotos horizontais com licença livre. Devolve lista de candidatos."""
     q = urllib.parse.urlencode({
         "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
-        "gsrsearch": f"{termo} filetype:bitmap", "gsrlimit": 25, "prop": "imageinfo",
+        "gsrsearch": f"{termo} filetype:bitmap", "gsrlimit": 40, "prop": "imageinfo",
         "iiprop": "url|size|extmetadata", "iiurlwidth": 1600})
     dados = json.loads(baixar("https://commons.wikimedia.org/w/api.php?" + q))
     paginas = sorted(dados.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+    achados = []
     for p in paginas:
         info = (p.get("imageinfo") or [{}])[0]
         meta = info.get("extmetadata", {})
@@ -57,13 +58,51 @@ def buscar_commons(termo):
         w, h = info.get("width", 0), info.get("height", 0)
         if not LICENCAS_LIVRES.match(lic) or w < 900 or w < h:
             continue
-        autor = limpar_html(meta.get("Artist", {}).get("value")) or "autor desconhecido"
-        autor = autor[:60]
-        return baixar(info["thumburl"]), f"Foto: {autor} / Wikimedia Commons ({lic})", info.get("descriptionurl")
-    return None, "", None
+        autor = limpar_html(meta.get("Artist", {}).get("value"))[:60] or "autor desconhecido"
+        achados.append({"titulo": p.get("title", ""), "url": info["thumburl"],
+                        "pagina": info.get("descriptionurl"),
+                        "credito": f"Foto: {autor} / Wikimedia Commons ({lic})"})
+        if len(achados) >= limite:
+            break
+    return achados
 
 
-def obter_foto(p, raiz):
+def candidatos_do_post(p):
+    vistos, lista = set(), []
+    for termo in [p["foto_busca"]] + p.get("foto_busca_alternativas", []):
+        try:
+            for c in buscar_commons(termo):
+                if c["url"] not in vistos and len(lista) < 9:
+                    vistos.add(c["url"]); c["busca"] = termo; lista.append(c)
+        except Exception as erro:
+            print("busca falhou:", termo, erro)
+    return lista
+
+
+def folha_de_candidatos(lista, destino):
+    """Monta uma folha 3x3 numerada com as fotos candidatas, para revisão."""
+    from PIL import Image, ImageDraw, ImageFont
+    import io
+    folha = Image.new("RGB", (1200, 900), "white")
+    d = ImageDraw.Draw(folha)
+    try:
+        fonte = ImageFont.truetype(str(AQUI / "fontes" / "Montserrat.ttf"), 40)
+    except Exception:
+        fonte = None
+    for i, c in enumerate(lista):
+        try:
+            im = Image.open(io.BytesIO(baixar(c["url"]))).convert("RGB")
+        except Exception:
+            continue
+        im.thumbnail((400, 300)); x, y = (i % 3) * 400, (i // 3) * 300
+        folha.paste(im, (x, y))
+        d.rectangle([x, y, x + 60, y + 55], fill="black")
+        d.text((x + 15, y + 5), str(i + 1), fill="yellow", font=fonte)
+    folha.save(destino)
+
+
+def obter_foto(p, raiz, pasta_cand):
+    """Devolve (bytes, crédito, origem). Também grava candidatos quando há foto_busca."""
     if p.get("foto"):
         c = raiz / p["foto"]
         if c.exists():
@@ -71,14 +110,19 @@ def obter_foto(p, raiz):
     if p.get("foto_url"):
         return baixar(p["foto_url"]), p.get("credito_foto", ""), p["foto_url"]
     if p.get("foto_busca"):
-        for termo in [p["foto_busca"]] + p.get("foto_busca_alternativas", []):
-            try:
-                foto, cred, pag = buscar_commons(termo)
-            except Exception as erro:
-                print("busca falhou:", termo, erro)
-                continue
-            if foto:
-                return foto, cred, pag
+        arq_json = pasta_cand / f"{p['id']}.json"
+        if arq_json.exists():
+            lista = json.loads(arq_json.read_text(encoding="utf-8"))
+        else:
+            lista = candidatos_do_post(p)
+            pasta_cand.mkdir(parents=True, exist_ok=True)
+            arq_json.write_text(json.dumps(lista, ensure_ascii=False, indent=2), encoding="utf-8")
+            if lista:
+                folha_de_candidatos(lista, pasta_cand / f"{p['id']}.png")
+        escolha = int(p.get("foto_escolha", 1)) - 1
+        if 0 <= escolha < len(lista):
+            c = lista[escolha]
+            return baixar(c["url"]), c["credito"], c["pagina"]
     return None, "", None
 
 
@@ -132,7 +176,7 @@ def montar_html(p, arroba, foto, credito):
     e = html.escape
     estilo = f"background-image:url({data_url(foto, 'image/jpeg')})" if foto else SEM_FOTO
     trocas = {
-        "{arquivo_fonte}": (AQUI / "fontes" / "Montserrat.ttf").as_uri(),
+        "{arquivo_fonte}": data_url((AQUI / "fontes" / "Montserrat.ttf").read_bytes(), "font/ttf"),
         "{cor}": cat["cor"],
         "{tam_titulo}": "68" if len(p["titulo"]) <= 40 else "58",
         "{tam_numero}": "88" if len(p.get("numero", "")) <= 8 else "72",
@@ -165,7 +209,7 @@ async def main(arq, saida):
         nav = await pw.chromium.launch(executable_path=os.environ.get("CHROME") or None)
         pag = await nav.new_page(viewport={"width": 1080, "height": 1350})
         for p in dados["posts"]:
-            foto, credito, origem = obter_foto(p, raiz)
+            foto, credito, origem = obter_foto(p, raiz, raiz / "candidatos" / pathlib.Path(arq).stem)
             await pag.set_content(montar_html(p, dados.get("arroba", "@safranews"), foto, credito))
             await pag.wait_for_timeout(400)
             destino = saida / f"{p['id']}.png"

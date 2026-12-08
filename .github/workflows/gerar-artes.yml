@@ -32,7 +32,7 @@ jobs:
       - name: Instalar dependências
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji
-          pip install -q playwright
+          pip install -q playwright pillow
           python -m playwright install --with-deps chromium
 
       - name: Descobrir pedidos novos
@@ -55,6 +55,6 @@ jobs:
         run: |
           git config user.name "safra-news-bot"
           git config user.email "safra-news-bot@users.noreply.github.com"
-          git add artes
+          git add -A
           git diff --cached --quiet || git commit -m "Artes geradas: ${{ steps.pedidos.outputs.lista }}"
           git pull --rebase -q && git push
