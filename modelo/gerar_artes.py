@@ -58,7 +58,7 @@ def buscar_commons(termo, limite=9):
         w, h = info.get("width", 0), info.get("height", 0)
         if not LICENCAS_LIVRES.match(lic) or w < 900 or w < h:
             continue
-        autor = limpar_html(meta.get("Artist", {}).get("value"))[:60] or "autor desconhecido"
+        autor = re.split(r"\s+from\s+|\s+-\s+|,", limpar_html(meta.get("Artist", {}).get("value")))[0].strip()[:40] or "autor desconhecido"
         achados.append({"titulo": p.get("title", ""), "url": info["thumburl"],
                         "pagina": info.get("descriptionurl"),
                         "credito": f"Foto: {autor} / Wikimedia Commons ({lic})"})
@@ -149,10 +149,11 @@ ul{margin-top:30px;list-style:none;display:flex;flex-direction:column;gap:14px}
 li{font-size:31px;line-height:1.3;font-weight:500;padding-left:44px;position:relative}
 li:before{content:"";position:absolute;left:0;top:13px;width:20px;height:20px;border-radius:50%;background:{cor}}
 footer{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;font-size:24px;font-weight:600}
-.fonte{opacity:.7;max-width:70%}
+.fonte{opacity:.75;max-width:72%}
+.cred{font-size:17px;font-weight:500;margin-top:6px;opacity:.85}
 .arroba{color:#F2B632;font-weight:800;font-size:28px}
 </style></head><body>
-<div class="bg"></div><div class="foto" style="{estilo_foto}"></div><div class="credito">{credito}</div>
+<div class="bg"></div><div class="foto" style="{estilo_foto}"></div>
 <div class="wrap">
  <header><div class="selo"><img src="{logo}"></div><div class="data">{data}</div></header>
  <div class="chip">{categoria}</div>
@@ -160,7 +161,7 @@ footer{margin-top:auto;display:flex;justify-content:space-between;align-items:fl
  <div class="destaque"><div class="icone">{icone}</div>
   <div><div class="numero">{numero}</div><div class="legenda-num">{legenda_numero}</div></div></div>
  <ul>{itens}</ul>
- <footer><div class="fonte">Fonte: {fonte}</div><div class="arroba">{arroba}</div></footer>
+ <footer><div class="fonte">Fonte: {fonte}<div class="cred">{credito}</div></div><div class="arroba">{arroba}</div></footer>
 </div></body></html>"""
 
 SEM_FOTO = ("background:radial-gradient(circle at 75% 45%,#FFD36B 0 70px,#F5A142 71px,"
