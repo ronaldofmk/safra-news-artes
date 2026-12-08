@@ -20,7 +20,8 @@
         "Lajedo de Pai Mateus",
         "caatinga Paraíba",
         "Sumé Paraíba"
-      ]
+      ],
+      "foto_escolha": 3
     },
     {
       "id": "clima-dezembro-nordeste",
@@ -35,10 +36,11 @@
         "Pouca chuva, concentrada no litoral"
       ],
       "fonte": "INMET / Climatempo",
-      "foto_busca": "caatinga seca",
+      "foto_busca": "caatinga paisagem",
       "foto_busca_alternativas": [
-        "sertão nordestino seca",
-        "açude seco"
+        "Caatinga landscape",
+        "seca Nordeste Brasil",
+        "sertão Pernambuco paisagem"
       ]
     }
   ]
