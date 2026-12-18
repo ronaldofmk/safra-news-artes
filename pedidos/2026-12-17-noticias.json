@@ -14,8 +14,13 @@
         "Conab leva oficinas sobre PAA e abastecimento"
       ],
       "fonte": "Agora RN / Canal Rural",
-      "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Sitio_angelim.jpg/1920px-Sitio_angelim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credito_foto": "Foto: Júnior Miranda / Wikimedia Commons (Public domain)"
+      "foto_busca": "feira agricultura familiar Rio Grande do Norte",
+      "foto_busca_alternativas": [
+        "Natal Rio Grande do Norte feira",
+        "feira da agricultura familiar Nordeste",
+        "feira agroecológica Brasil",
+        "agricultoras feira produtos"
+      ]
     },
     {
       "id": "02-safra-rn",
