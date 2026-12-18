@@ -26,6 +26,8 @@ CATEGORIAS = {
     "fruticultura": {"nome": "FRUTICULTURA",       "cor": "#B5367A", "icone": "🍇"},
     "inovacao":     {"nome": "INOVAÇÃO NO AGRO",   "cor": "#2FBF71", "icone": "💡"},
     "curiosidade":  {"nome": "VOCÊ SABIA?",        "cor": "#F2B632", "icone": "🤔"},
+    "safra":        {"nome": "SAFRA & GRÃOS",      "cor": "#2FBF71", "icone": "🌽"},
+    "agenda":       {"nome": "AGENDA DO AGRO",     "cor": "#2FBF71", "icone": "📅"},
     "resumo":       {"nome": "RESUMO DA SEMANA",   "cor": "#3FA7D6", "icone": "📰"},
 }
 
@@ -129,40 +131,27 @@ def obter_foto(p, raiz, pasta_cand):
 TEMPLATE = """<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 @font-face{font-family:'Montserrat';src:url('{arquivo_fonte}') format('truetype');font-weight:100 900}
 *{margin:0;padding:0;box-sizing:border-box}
-body{width:1080px;height:1350px;font-family:'Montserrat',sans-serif;background:#0E3B2C;color:#F7F1E3;overflow:hidden;position:relative}
-.bg{position:absolute;inset:0;background:radial-gradient(circle at 85% 12%,{cor}33 0,transparent 38%),repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0 2px,transparent 2px 26px)}
-.foto{position:absolute;left:0;right:0;top:0;height:640px;background-size:cover;background-position:center}
-.foto:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,59,44,.15) 0%,rgba(14,59,44,0) 35%,rgba(14,59,44,.85) 85%,#0E3B2C 100%)}
-.credito{position:absolute;right:28px;top:596px;max-width:760px;text-align:right;font-size:17px;font-weight:500;color:#ffffffcc;z-index:2;text-shadow:0 1px 3px #000}
-.wrap{position:relative;height:100%;padding:72px 80px;display:flex;flex-direction:column}
-header{display:flex;align-items:center;justify-content:space-between}
-.selo{background:#fff;border-radius:22px;padding:14px 22px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-.selo img{height:70px;display:block}
-.data{font-size:26px;font-weight:600;background:rgba(0,0,0,.45);padding:10px 18px;border-radius:12px}
-.chip{margin-top:420px;align-self:flex-start;background:{cor};color:#0E3B2C;font-weight:800;font-size:28px;letter-spacing:3px;padding:14px 28px;border-radius:999px}
-h1{margin-top:28px;font-size:{tam_titulo}px;line-height:1.08;font-weight:900;letter-spacing:-1px}
-.destaque{margin-top:30px;display:flex;align-items:center;gap:28px}
-.icone{font-size:90px;line-height:1;font-family:'Noto Color Emoji'}
-.numero{font-size:{tam_numero}px;font-weight:900;color:{cor};line-height:1}
-.legenda-num{font-size:30px;font-weight:600;opacity:.85;margin-top:8px}
-ul{margin-top:30px;list-style:none;display:flex;flex-direction:column;gap:14px}
-li{font-size:31px;line-height:1.3;font-weight:500;padding-left:44px;position:relative}
-li:before{content:"";position:absolute;left:0;top:13px;width:20px;height:20px;border-radius:50%;background:{cor}}
-footer{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;font-size:24px;font-weight:600}
-.fonte{opacity:.75;max-width:72%}
-.cred{font-size:17px;font-weight:500;margin-top:6px;opacity:.85}
-.arroba{color:#F2B632;font-weight:800;font-size:28px}
+body{width:1080px;height:1350px;font-family:'Montserrat',sans-serif;overflow:hidden;position:relative;background:#0B2A1E;color:#fff}
+.foto{position:absolute;inset:0;background-size:cover;background-position:center}
+.sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 38%,rgba(10,40,28,.92) 62%,#0B2A1E 100%)}
+.wm{position:absolute;right:-90px;bottom:150px;width:560px;opacity:.20}
+.top{position:absolute;top:56px;left:0;right:0;text-align:center}
+.top img{height:150px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.5));background:#fff;padding:18px 34px;border-radius:30px}
+.bx{position:absolute;left:80px;right:80px;bottom:70px}
+.k{display:inline-block;background:#2FBF71;color:#16271E;font-weight:800;letter-spacing:4px;font-size:26px;padding:12px 26px;border-radius:8px}
+h1{font-size:{tam_titulo}px;line-height:1.05;font-weight:900;margin:26px 0 22px}
+.n{font-size:30px;font-weight:600;opacity:.95}.n b{color:#2FBF71;font-size:44px;font-weight:900}
+ul{list-style:none}li{font-size:30px;margin-top:10px;opacity:.95}li:before{content:"\\25B8  ";color:#2FBF71}
+.ft{display:flex;justify-content:space-between;align-items:center;margin-top:34px;padding-top:22px;border-top:2px solid #ffffff33;font-size:21px}
+.ft .fonte{opacity:.85}.ft small{opacity:.8;font-size:17px}
+.ft b{font-size:30px}
 </style></head><body>
-<div class="bg"></div><div class="foto" style="{estilo_foto}"></div>
-<div class="wrap">
- <header><div class="selo"><img src="{logo}"></div><div class="data">{data}</div></header>
- <div class="chip">{categoria}</div>
- <h1>{titulo}</h1>
- <div class="destaque"><div class="icone">{icone}</div>
-  <div><div class="numero">{numero}</div><div class="legenda-num">{legenda_numero}</div></div></div>
- <ul>{itens}</ul>
- <footer><div class="fonte">Fonte: {fonte}<div class="cred">{credito}</div></div><div class="arroba">{arroba}</div></footer>
-</div></body></html>"""
+<div class="foto" style="{estilo_foto}"></div><div class="sh"></div><img class="wm" src="{folha}">
+<div class="top"><img src="{logo}"></div>
+<div class="bx"><span class="k">{categoria}</span><h1>{titulo}</h1>
+<div class="n"><b>{numero}</b> {legenda_numero}</div><ul>{itens}</ul>
+<div class="ft"><div class="fonte">Fonte: {fonte}<br><small>{credito}</small></div><b>{arroba}</b></div></div>
+</body></html>"""
 
 SEM_FOTO = ("background:radial-gradient(circle at 75% 45%,#FFD36B 0 70px,#F5A142 71px,"
             "#E8772E 30%,#9C3D1F 70%,#5a2412 100%)")
@@ -179,7 +168,8 @@ def montar_html(p, arroba, foto, credito):
     trocas = {
         "{arquivo_fonte}": data_url((AQUI / "fontes" / "Montserrat.ttf").read_bytes(), "font/ttf"),
         "{cor}": cat["cor"],
-        "{tam_titulo}": "68" if len(p["titulo"]) <= 40 else "58",
+        "{tam_titulo}": "84" if len(p["titulo"]) <= 40 else ("76" if len(p["titulo"]) <= 60 else "66"),
+        "{folha}": data_url((AQUI / "folha.png").read_bytes(), "image/png"),
         "{tam_numero}": "88" if len(p.get("numero", "")) <= 8 else "72",
         "{estilo_foto}": estilo,
         "{credito}": e(credito),
