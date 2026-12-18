@@ -164,7 +164,7 @@ def data_url(b, mime):
 def montar_html(p, arroba, foto, credito):
     cat = CATEGORIAS[p["categoria"]]
     e = html.escape
-    estilo = f"background-image:url({data_url(foto, 'image/jpeg')})" if foto else SEM_FOTO
+    estilo = (f"background-image:url({data_url(foto, 'image/jpeg')});background-position:{p.get('foto_posicao', 'center')}" if foto else SEM_FOTO)
     trocas = {
         "{arquivo_fonte}": data_url((AQUI / "fontes" / "Montserrat.ttf").read_bytes(), "font/ttf"),
         "{cor}": cat["cor"],
