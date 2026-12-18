@@ -15,6 +15,15 @@ Gera as artes dos posts do Instagram do Safra News (1080×1350) com a logo, o mo
 
 `clima`, `chuva`, `preco`, `bovino`, `caprino`, `fruticultura`, `inovacao`, `curiosidade`, `resumo`.
 
+## Regra de ouro das fotos
+
+A foto **sempre precisa ter contexto com a notícia**: o mesmo lugar, evento, projeto, produto ou animal de que a notícia fala.
+Ordem de preferência:
+1. Foto do próprio fato (evento, local, projeto), de licença livre ou de assessoria de imprensa oficial com crédito.
+2. Foto livre do mesmo lugar/cidade/região da notícia.
+3. Foto livre do mesmo tema (só se 1 e 2 não existirem), marcada como "imagem ilustrativa" na legenda.
+Nunca usar: foto genérica sem relação, foto de outro estado/evento com nome visível, foto de pessoas tirada de reportagem sobre outro assunto.
+
 ## Fontes de foto permitidas
 
 Banco de imagens próprio, Wikimedia Commons (CC0, CC BY, CC BY-SA, domínio público), Agência Brasil (CC BY), Unsplash, Pexels e Pixabay. Sempre com crédito.
