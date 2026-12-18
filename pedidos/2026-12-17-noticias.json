@@ -36,12 +36,12 @@
         "Bahia lidera o Nordeste: 13,9 milhões de t"
       ],
       "fonte": "IBGE / Agora RN",
-      "foto_busca": "milho Rio Grande do Norte",
+      "foto_busca": "roça de milho",
       "foto_busca_alternativas": [
-        "plantação de milho sertão",
-        "colheita de milho Nordeste",
-        "milharal Paraíba",
-        "feijão colheita agricultor"
+        "milho Ceará",
+        "feijão-de-corda plantação",
+        "milho Zea mays Brasil plantação",
+        "colheita de feijão"
       ]
     },
     {
@@ -57,13 +57,8 @@
         "Nova jornada reduz o ritmo de abates"
       ],
       "fonte": "Cepea/Esalq · Canal Rural",
-      "foto_busca": "boi Nelore confinamento",
-      "foto_busca_alternativas": [
-        "Nelore bull",
-        "gado gordo confinamento",
-        "feedlot cattle Brazil",
-        "boi gordo Nelore"
-      ]
+      "foto_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Nelore_1%C2%BA_Zurita_-_EMAPA_020307_REFON_7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credito_foto": "Foto: Jose Reynaldo da Fonseca / Wikimedia Commons (CC BY-SA 3.0)"
     },
     {
       "id": "04-clima-atlantico",
@@ -99,12 +94,8 @@
         "Custos altos ainda travam a recuperação"
       ],
       "fonte": "CNA / Agrolink",
-      "foto_busca": "rebanho Nelore pasto",
-      "foto_busca_alternativas": [
-        "pecuária de corte Brasil",
-        "gado de corte rebanho",
-        "Nelore herd Brazil"
-      ]
+      "foto_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Tocando_a_Boiada.png/1920px-Tocando_a_Boiada.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito_foto": "Foto: Christopher Borges / Wikimedia Commons (CC BY 2.0)"
     }
   ]
 }
