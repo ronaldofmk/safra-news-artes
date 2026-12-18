@@ -36,13 +36,13 @@
         "Bahia lidera o Nordeste: 13,9 milhões de t"
       ],
       "fonte": "IBGE / Agora RN",
-      "foto_busca": "plantação de milho Nordeste",
+      "foto_busca": "milho Rio Grande do Norte",
       "foto_busca_alternativas": [
-        "milharal sertão",
-        "plantação de feijão",
-        "colheita de milho Brasil"
-      ],
-      "foto_escolha": 1
+        "plantação de milho sertão",
+        "colheita de milho Nordeste",
+        "milharal Paraíba",
+        "feijão colheita agricultor"
+      ]
     },
     {
       "id": "03-boi-gordo",
@@ -57,12 +57,13 @@
         "Nova jornada reduz o ritmo de abates"
       ],
       "fonte": "Cepea/Esalq · Canal Rural",
-      "foto_busca": "gado Nelore",
+      "foto_busca": "boi Nelore confinamento",
       "foto_busca_alternativas": [
-        "Nelore cattle Brazil",
-        "gado de corte pasto"
-      ],
-      "foto_escolha": 1
+        "Nelore bull",
+        "gado gordo confinamento",
+        "feedlot cattle Brazil",
+        "boi gordo Nelore"
+      ]
     },
     {
       "id": "04-clima-atlantico",
@@ -98,12 +99,12 @@
         "Custos altos ainda travam a recuperação"
       ],
       "fonte": "CNA / Agrolink",
-      "foto_busca": "colheita trator Brasil",
+      "foto_busca": "rebanho Nelore pasto",
       "foto_busca_alternativas": [
-        "colheitadeira soja",
-        "agricultura Brasil campo"
-      ],
-      "foto_escolha": 1
+        "pecuária de corte Brasil",
+        "gado de corte rebanho",
+        "Nelore herd Brazil"
+      ]
     }
   ]
 }
