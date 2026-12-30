@@ -136,7 +136,8 @@ body{width:1080px;height:1350px;font-family:'Montserrat',sans-serif;overflow:hid
 .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 38%,rgba(10,40,28,.92) 62%,#0B2A1E 100%)}
 .wm{position:absolute;right:-90px;bottom:150px;width:560px;opacity:.20}
 .top{position:absolute;top:56px;left:0;right:0;text-align:center}
-.top img{height:150px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.5));background:#fff;padding:18px 34px;border-radius:30px}
+.top img{height:128px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.5));background:#fff;padding:15px 29px;border-radius:26px}
+body.logo-sem-fundo .top img{height:150px;background:none;padding:0;border-radius:0;filter:drop-shadow(0 3px 10px rgba(0,0,0,.7)) drop-shadow(0 0 2px rgba(0,0,0,.5))}
 .bx{position:absolute;left:80px;right:80px;bottom:70px}
 .k{display:inline-block;background:#2FBF71;color:#16271E;font-weight:800;letter-spacing:4px;font-size:26px;padding:12px 26px;border-radius:8px}
 h1{font-size:{tam_titulo}px;line-height:1.05;font-weight:900;margin:26px 0 22px}
@@ -145,12 +146,42 @@ ul{list-style:none}li{font-size:30px;margin-top:10px;opacity:.95}li:before{conte
 .ft{display:flex;justify-content:space-between;align-items:center;margin-top:34px;padding-top:22px;border-top:2px solid #ffffff33;font-size:21px}
 .ft .fonte{opacity:.85}.ft small{opacity:.8;font-size:17px}
 .ft b{font-size:30px}
-</style></head><body>
+</style></head><body class="{classe_logo}">
 <div class="foto" style="{estilo_foto}"></div><div class="sh"></div><img class="wm" src="{folha}">
 <div class="top"><img src="{logo}"></div>
 <div class="bx"><span class="k">{categoria}</span><h1>{titulo}</h1>
 <div class="n"><b>{numero}</b> {legenda_numero}</div><ul>{itens}</ul>
 <div class="ft"><div class="fonte">Fonte: {fonte}<br><small>{credito}</small></div><b>{arroba}</b></div></div>
+</body></html>"""
+
+TEMPLATE_STORY = """<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'Montserrat';src:url('{arquivo_fonte}') format('truetype');font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;font-family:'Montserrat',sans-serif;overflow:hidden;position:relative;background:#0B2A1E;color:#fff}
+.foto{position:absolute;inset:0;background-size:cover;background-position:center}
+.sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 16%,rgba(0,0,0,0) 34%,rgba(10,40,28,.9) 48%,#0B2A1E 100%)}
+.wm{position:absolute;right:-110px;bottom:520px;width:640px;opacity:.20}
+.top{position:absolute;top:250px;left:0;right:0;text-align:center}
+.top img{height:150px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.5));background:#fff;padding:18px 34px;border-radius:30px}
+body.logo-sem-fundo .top img{height:176px;background:none;padding:0;border-radius:0;filter:drop-shadow(0 3px 10px rgba(0,0,0,.7)) drop-shadow(0 0 2px rgba(0,0,0,.5))}
+.bx{position:absolute;left:80px;right:80px;bottom:500px}
+.k{display:inline-block;background:#2FBF71;color:#16271E;font-weight:800;letter-spacing:4px;font-size:30px;padding:14px 30px;border-radius:8px}
+h1{font-size:{tam_titulo_story}px;line-height:1.04;font-weight:900;margin:26px 0 22px}
+.n{font-size:36px;font-weight:600}.n b{display:block;color:#2FBF71;font-size:{tam_numero_story}px;font-weight:900;line-height:1.05}
+ul{list-style:none;margin-top:18px}li{font-size:34px;margin-top:14px;opacity:.95}li:before{content:"\\25B8  ";color:#2FBF71}
+.cta{position:absolute;left:0;right:0;bottom:375px;text-align:center}
+.cta span{display:inline-block;background:#fff;color:#16271E;font-weight:800;font-size:32px;padding:18px 40px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.cta span b{color:#1E7D48}
+.ft{position:absolute;left:80px;right:80px;bottom:260px;display:flex;justify-content:space-between;align-items:flex-end;font-size:21px}
+.ft .fonte{opacity:.85}.ft small{opacity:.8;font-size:17px}
+.ft b{font-size:32px}
+</style></head><body class="{classe_logo}">
+<div class="foto" style="{estilo_foto}"></div><div class="sh"></div><img class="wm" src="{folha}">
+<div class="top"><img src="{logo}"></div>
+<div class="bx"><span class="k">{categoria}</span><h1>{titulo}</h1>
+<div class="n"><b>{numero}</b>{legenda_numero}</div><ul>{itens}</ul></div>
+<div class="cta"><span>Leia a matéria completa no <b>feed</b> 👆</span></div>
+<div class="ft"><div class="fonte">Fonte: {fonte}<br><small>{credito}</small></div><b>{arroba}</b></div>
 </body></html>"""
 
 SEM_FOTO = ("background:radial-gradient(circle at 75% 45%,#FFD36B 0 70px,#F5A142 71px,"
@@ -161,7 +192,25 @@ def data_url(b, mime):
     return f"data:{mime};base64," + base64.b64encode(b).decode()
 
 
-def montar_html(p, arroba, foto, credito):
+def estilo_logo(p, foto):
+    """'fundo' (selo branco) ou 'sem-fundo'. Automático: topo claro da foto pede o selo branco."""
+    escolha = p.get("logo_estilo", "auto")
+    if escolha in ("fundo", "sem-fundo"):
+        return escolha
+    if not foto:
+        return "sem-fundo"
+    try:
+        from PIL import Image, ImageStat
+        import io
+        im = Image.open(io.BytesIO(foto)).convert("L")
+        w, h = im.size
+        topo = im.crop((int(w * .25), 0, int(w * .75), int(h * .30)))
+        return "fundo" if ImageStat.Stat(topo).mean[0] > 150 else "sem-fundo"
+    except Exception:
+        return "fundo"
+
+
+def montar_html(p, arroba, foto, credito, formato="feed"):
     cat = CATEGORIAS[p["categoria"]]
     e = html.escape
     estilo = (f"background-image:url({data_url(foto, 'image/jpeg')});background-position:{p.get('foto_posicao', 'center')}" if foto else SEM_FOTO)
@@ -173,7 +222,10 @@ def montar_html(p, arroba, foto, credito):
         "{tam_numero}": "88" if len(p.get("numero", "")) <= 8 else "72",
         "{estilo_foto}": estilo,
         "{credito}": e(credito),
-        "{logo}": data_url((AQUI / "logo.png").read_bytes(), "image/png"),
+        "{classe_logo}": "logo-" + estilo_logo(p, foto),
+        "{logo}": data_url((AQUI / ("logo.png" if estilo_logo(p, foto) == "fundo" else "logo_clara.png")).read_bytes(), "image/png"),
+        "{tam_titulo_story}": "96" if len(p["titulo"]) <= 40 else ("86" if len(p["titulo"]) <= 60 else "76"),
+        "{tam_numero_story}": "110" if len(p.get("numero", "")) <= 8 else "90",
         "{data}": e(p["data"]),
         "{categoria}": cat["nome"],
         "{titulo}": e(p["titulo"]),
@@ -182,7 +234,7 @@ def montar_html(p, arroba, foto, credito):
         "{legenda_numero}": e(p.get("legenda_numero", "")),
         "{itens}": "".join(f"<li>{e(i)}</li>" for i in p["itens"][:3]),
     }
-    out = TEMPLATE
+    out = TEMPLATE_STORY if formato == "story" else TEMPLATE
     for k, v in trocas.items():
         if v is not None:
             out = out.replace(k, v)
@@ -201,10 +253,16 @@ async def main(arq, saida):
         pag = await nav.new_page(viewport={"width": 1080, "height": 1350})
         for p in dados["posts"]:
             foto, credito, origem = obter_foto(p, raiz, raiz / "candidatos" / pathlib.Path(arq).stem)
-            await pag.set_content(montar_html(p, dados.get("arroba", "@safranews"), foto, credito))
+            arroba = dados.get("arroba", "@safranews")
+            await pag.set_viewport_size({"width": 1080, "height": 1350})
+            await pag.set_content(montar_html(p, arroba, foto, credito))
             await pag.wait_for_timeout(400)
             destino = saida / f"{p['id']}.png"
             await pag.screenshot(path=str(destino))
+            await pag.set_viewport_size({"width": 1080, "height": 1920})
+            await pag.set_content(montar_html(p, arroba, foto, credito, "story"))
+            await pag.wait_for_timeout(400)
+            await pag.screenshot(path=str(saida / f"{p['id']}-story.png"))
             creditos[p["id"]] = {"credito_foto": credito, "origem_foto": origem}
             print(destino, "|", credito or "sem foto")
         await nav.close()

@@ -11,6 +11,19 @@ Gera as artes dos posts do Instagram do Safra News (1080×1350) com a logo, o mo
    - salva as artes em `artes/<nome-do-pedido>/` com um `creditos.json`.
 3. O endereço público de cada arte (`https://raw.githubusercontent.com/ronaldofmk/safra-news-artes/main/artes/...png`) é enviado ao Buffer, que publica no Instagram.
 
+## Formatos gerados
+
+Para cada post o robô gera:
+- `ID.png`: feed (1080×1350);
+- `ID-story.png`: stories (1080×1920), com o conteúdo dentro da área segura do Instagram e o convite "Leia a matéria completa no feed".
+
+## Logo
+
+Dois estilos padrão, escolhidos automaticamente pela claridade do topo da foto:
+- `fundo`: selo branco com a logo original (fotos com topo claro);
+- `sem-fundo`: logo direto sobre a foto, com "Safra" e a folha em branco e sombra suave (fotos com topo escuro ou colorido).
+Para forçar um deles, use `"logo_estilo": "fundo"` ou `"sem-fundo"` no post.
+
 ## Categorias
 
 `clima`, `chuva`, `preco`, `bovino`, `caprino`, `fruticultura`, `inovacao`, `curiosidade`, `resumo`.
