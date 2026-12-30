@@ -1,11 +1,11 @@
 {
   "01-eudr-europa": {
-    "credito_foto": "Foto: Roosevelt Pinheiro/ABr / Wikimedia Commons (CC BY 3.0 br)",
-    "origem_foto": "https://commons.wikimedia.org/wiki/File:Ronodon%C3%B3polis_colheita_soja_(Roosevelt_Pinheiro)_28mar09.jpg"
+    "credito_foto": "",
+    "origem_foto": null
   },
   "02-chuva-janeiro": {
-    "credito_foto": "Foto: Fabricioararipina13 / Wikimedia Commons (CC BY-SA 4.0)",
-    "origem_foto": "https://commons.wikimedia.org/wiki/File:Caatinga_ap%C3%B3s_as_chuvas_de_novembro.jpg"
+    "credito_foto": "",
+    "origem_foto": null
   },
   "03-boi-gordo": {
     "credito_foto": "Foto: Jose Reynaldo da Fonseca / Wikimedia Commons (CC BY-SA 3.0)",
@@ -16,7 +16,7 @@
     "origem_foto": "https://commons.wikimedia.org/wiki/File:SojaBrasnorte.jpg"
   },
   "05-ovinos-embrapa": {
-    "credito_foto": "Foto: Agriculturasp / Wikimedia Commons (CC BY 2.0)",
-    "origem_foto": "https://commons.wikimedia.org/wiki/File:Ovinos_Santa_Ines_(cropped_2).jpg"
+    "credito_foto": "",
+    "origem_foto": null
   }
 }
