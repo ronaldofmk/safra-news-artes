@@ -1,11 +1,11 @@
 {
   "01-eudr-europa": {
-    "credito_foto": "",
-    "origem_foto": null
+    "credito_foto": "Foto: EPTrilhas / Wikimedia Commons (CC BY 4.0)",
+    "origem_foto": "https://commons.wikimedia.org/wiki/File:A_evolu%C3%A7%C3%A3o_anual_do_desmatamento_na_Amaz%C3%B4nia_Legal.png"
   },
   "02-chuva-janeiro": {
-    "credito_foto": "",
-    "origem_foto": null
+    "credito_foto": "Foto: José Rildo da Nobrega Alencar / Wikimedia Commons (CC BY-SA 3.0)",
+    "origem_foto": "https://commons.wikimedia.org/wiki/File:A%C3%A7ude_do_Jatob%C3%A1_Sangrando_-_Patos_PB.jpg"
   },
   "03-boi-gordo": {
     "credito_foto": "Foto: Jose Reynaldo da Fonseca / Wikimedia Commons (CC BY-SA 3.0)",
@@ -16,7 +16,7 @@
     "origem_foto": "https://commons.wikimedia.org/wiki/File:SojaBrasnorte.jpg"
   },
   "05-ovinos-embrapa": {
-    "credito_foto": "",
-    "origem_foto": null
+    "credito_foto": "Foto: Agriculturasp / Wikimedia Commons (CC BY 2.0)",
+    "origem_foto": "https://commons.wikimedia.org/wiki/File:Ovinos_Santa_Ines.jpg"
   }
 }
