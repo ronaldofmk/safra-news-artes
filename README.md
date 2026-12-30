@@ -27,7 +27,7 @@ Para cada post o robô gera:
 
 - `foto_posicao`: qual parte da foto aparece (ex.: "15% center").
 - `foto_subir`: sobe a foto em pixels, quando o assunto está na parte de baixo.
-- `foto_inteira`: mostra a foto horizontal inteira no topo da arte (bom para animais e cenas largas); `foto_topo` ajusta a altura.
+- `foto_inteira`: mostra a foto horizontal inteira no topo da arte (bom para animais e cenas largas); `foto_topo` (feed) e `foto_topo_story` (story) ajustam a altura.
 
 ## Logo
 

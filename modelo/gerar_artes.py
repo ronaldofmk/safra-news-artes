@@ -227,7 +227,7 @@ def montar_html(p, arroba, foto, credito, formato="feed"):
     cat = CATEGORIAS[p["categoria"]]
     e = html.escape
     if foto and p.get("foto_inteira"):
-        topo = int(p.get("foto_topo", 330 if formato == "story" else 150))
+        topo = int(p.get("foto_topo_story", 0)) if formato == "story" else int(p.get("foto_topo", 150))
         estilo = (f"background-image:url({data_url(foto, 'image/jpeg')});background-size:100% auto;"
                   f"background-repeat:no-repeat;background-position:center {topo}px")
     else:
