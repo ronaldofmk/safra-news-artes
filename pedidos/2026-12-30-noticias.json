@@ -42,7 +42,8 @@
         "céu de chuva Bahia"
       ],
       "foto_escolha": 4,
-      "foto_posicao": "center 85%"
+      "foto_posicao": "center",
+      "foto_subir": 420
     },
     {
       "id": "03-boi-gordo",
@@ -81,7 +82,8 @@
         "plantação de soja Brasil"
       ],
       "foto_escolha": 4,
-      "foto_posicao": "center 90%"
+      "foto_posicao": "center",
+      "foto_subir": 420
     },
     {
       "id": "05-ovinos-embrapa",
