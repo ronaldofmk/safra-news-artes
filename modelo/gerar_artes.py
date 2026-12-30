@@ -159,7 +159,7 @@ TEMPLATE_STORY = """<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{width:1080px;height:1920px;font-family:'Montserrat',sans-serif;overflow:hidden;position:relative;background:#0B2A1E;color:#fff}
 .foto{position:absolute;inset:0;background-size:cover;background-position:center}
-.sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 16%,rgba(0,0,0,0) 34%,rgba(10,40,28,.55) 30%,rgba(10,40,28,.93) 42%,#0B2A1E 100%)}
+.sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 14%,rgba(0,0,0,0) 20%,rgba(10,40,28,.55) 32%,rgba(10,40,28,.93) 42%,#0B2A1E 100%)}
 .wm{position:absolute;right:-110px;bottom:520px;width:640px;opacity:.20}
 .top{position:absolute;top:250px;left:0;right:0;text-align:center}
 .top img{height:150px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.5));background:#fff;padding:18px 34px;border-radius:30px}
