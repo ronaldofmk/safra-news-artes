@@ -51,7 +51,19 @@ def buscar_commons(termo, limite=9):
         "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
         "gsrsearch": f"{termo} filetype:bitmap", "gsrlimit": 40, "prop": "imageinfo",
         "iiprop": "url|size|extmetadata", "iiurlwidth": 1600})
-    dados = json.loads(baixar("https://commons.wikimedia.org/w/api.php?" + q))
+    import time
+    dados = {}
+    for tentativa in range(4):
+        try:
+            dados = json.loads(baixar("https://commons.wikimedia.org/w/api.php?" + q))
+        except Exception as erro:
+            print("commons erro:", termo, erro)
+            dados = {}
+        if "query" in dados:
+            break
+        print("commons sem resultado/erro:", termo, str(dados)[:200])
+        time.sleep(5 * (tentativa + 1))
+    time.sleep(1)
     paginas = sorted(dados.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     achados = []
     for p in paginas:
