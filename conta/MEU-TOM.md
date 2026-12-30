@@ -21,7 +21,7 @@ Segundo o Inmet, os maiores volumes ficam no centro do Matopiba e no centro-sul 
 
 O calor também fica acima do normal, com até 2 °C a mais em áreas da região. Isso aumenta o risco de estresse hídrico e de doenças na lavoura.
 
-Siga o @safranews para acompanhar a previsão do tempo para o agro do Nordeste.
+Siga o @safranews_ para acompanhar a previsão do tempo para o agro do Nordeste.
 
 Fonte: Inmet
 

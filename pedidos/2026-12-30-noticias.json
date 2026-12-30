@@ -1,5 +1,5 @@
 {
-  "arroba": "@safranews",
+  "arroba": "@safranews_",
   "posts": [
     {
       "id": "01-eudr-europa",
@@ -108,5 +108,5 @@
       "foto_posicao": "60% 75%"
     }
   ],
-  "revisao": 1
+  "revisao": 2
 }

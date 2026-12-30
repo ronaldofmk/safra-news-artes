@@ -254,7 +254,7 @@ async def main(arq, saida):
         pag = await nav.new_page(viewport={"width": 1080, "height": 1350})
         for p in dados["posts"]:
             foto, credito, origem = obter_foto(p, raiz, raiz / "candidatos" / pathlib.Path(arq).stem)
-            arroba = dados.get("arroba", "@safranews")
+            arroba = dados.get("arroba", "@safranews_")
             await pag.set_viewport_size({"width": 1080, "height": 1350})
             await pag.set_content(montar_html(p, arroba, foto, credito))
             await pag.wait_for_timeout(400)
