@@ -20,7 +20,9 @@
         "desmatamento Ibama",
         "área desmatada floresta",
         "queimada desmatamento Brasil"
-      ]
+      ],
+      "foto_escolha": 5,
+      "foto_posicao": "center"
     },
     {
       "id": "02-chuva-janeiro",
@@ -41,7 +43,9 @@
         "nuvem de chuva Nordeste",
         "temporal sertão",
         "rain storm northeast Brazil"
-      ]
+      ],
+      "foto_escolha": 7,
+      "foto_posicao": "center"
     },
     {
       "id": "03-boi-gordo",
@@ -102,7 +106,9 @@
         "ovinos Morada Nova",
         "ovino deslanado",
         "sheep Brazil"
-      ]
+      ],
+      "foto_escolha": 7,
+      "foto_posicao": "25% center"
     }
   ],
   "revisao": 3
