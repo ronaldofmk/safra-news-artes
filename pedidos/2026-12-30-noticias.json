@@ -19,7 +19,8 @@
         "cattle ear tag Brazil",
         "gado com brinco",
         "soja colheita Brasil"
-      ]
+      ],
+      "foto_escolha": 1
     },
     {
       "id": "02-chuva-janeiro",
@@ -39,7 +40,8 @@
         "açude cheio Nordeste",
         "chuva caatinga",
         "céu de chuva Bahia"
-      ]
+      ],
+      "foto_escolha": 4
     },
     {
       "id": "03-boi-gordo",
@@ -75,7 +77,8 @@
         "colheita de soja Bahia",
         "Luís Eduardo Magalhães soja",
         "plantação de soja Brasil"
-      ]
+      ],
+      "foto_escolha": 4
     },
     {
       "id": "05-ovinos-embrapa",
@@ -95,7 +98,8 @@
         "ovelhas caatinga",
         "rebanho de ovinos Nordeste",
         "sheep Brazil semiarid"
-      ]
+      ],
+      "foto_escolha": 2
     }
   ]
 }
