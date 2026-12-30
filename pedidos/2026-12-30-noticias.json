@@ -41,7 +41,8 @@
         "chuva caatinga",
         "céu de chuva Bahia"
       ],
-      "foto_escolha": 4
+      "foto_escolha": 4,
+      "foto_posicao": "center 85%"
     },
     {
       "id": "03-boi-gordo",
@@ -57,7 +58,8 @@
       ],
       "fonte": "Cepea/Esalq · Canal Rural",
       "foto_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Nelore_1%C2%BA_Zurita_-_EMAPA_020307_REFON_14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credito_foto": "Foto: Jose Reynaldo da Fonseca / Wikimedia Commons (CC BY-SA 3.0)"
+      "credito_foto": "Foto: Jose Reynaldo da Fonseca / Wikimedia Commons (CC BY-SA 3.0)",
+      "foto_posicao": "0% 80%"
     },
     {
       "id": "04-exportacoes-nordeste",
@@ -78,7 +80,8 @@
         "Luís Eduardo Magalhães soja",
         "plantação de soja Brasil"
       ],
-      "foto_escolha": 4
+      "foto_escolha": 4,
+      "foto_posicao": "center 90%"
     },
     {
       "id": "05-ovinos-embrapa",
@@ -99,7 +102,8 @@
         "rebanho de ovinos Nordeste",
         "sheep Brazil semiarid"
       ],
-      "foto_escolha": 2
+      "foto_escolha": 2,
+      "foto_posicao": "60% 75%"
     }
   ]
 }
