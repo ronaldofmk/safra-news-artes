@@ -30,4 +30,5 @@ Fonte: Inmet
 - Nada inventado: número, data e fato só com fonte. A fonte sempre no fim.
 - Orientação prática só quando vier de órgão técnico (Embrapa, Inmet, Conab etc.), com a fonte.
 - Crédito da foto na legenda, logo depois da fonte.
+- PRIORIDADE INEGOCIÁVEL: a foto da arte representa fielmente a notícia (ver README, Regra de ouro das fotos).
 - 3 a 5 hashtags no fim, variando a cada post.

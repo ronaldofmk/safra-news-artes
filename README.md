@@ -34,7 +34,14 @@ Para forçar um deles, use `"logo_estilo": "fundo"` ou `"sem-fundo"` no post.
 
 `clima`, `chuva`, `preco`, `bovino`, `caprino`, `fruticultura`, `inovacao`, `curiosidade`, `resumo`.
 
-## Regra de ouro das fotos
+## Regra de ouro das fotos (PRIORIDADE INEGOCIÁVEL)
+
+A foto precisa **representar fielmente a notícia**: quem olha a foto tem que entender o assunto antes de ler o título.
+- Desmatamento → área desmatada, troncos derrubados, queimada. Não vale colheita ou paisagem genérica.
+- Chuva → nuvens de chuva, chuva caindo, açude sangrando. Não vale mato ou paisagem sem céu de chuva.
+- Animal (boi, ovino, caprino) → o animal de frente ou de lado, com a cabeça visível na parte de cima da arte (o texto cobre a metade de baixo). Não vale animal de costas ou com a cara escondida.
+- Preço/mercado → o produto ou o animal do preço.
+Se nenhuma candidata cumprir isso, refaça a busca com outros termos (português e inglês) até achar. Nunca publique com foto "mais ou menos".
 
 A foto **sempre precisa ter contexto com a notícia**: o mesmo lugar, evento, projeto, produto ou animal de que a notícia fala.
 Ordem de preferência:
