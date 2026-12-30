@@ -22,7 +22,8 @@
         "queimada desmatamento Brasil"
       ],
       "foto_escolha": 5,
-      "foto_posicao": "center"
+      "foto_posicao": "center",
+      "foto_subir": 380
     },
     {
       "id": "02-chuva-janeiro",
