@@ -1,0 +1,101 @@
+{
+  "arroba": "@safranews",
+  "posts": [
+    {
+      "id": "01-eudr-europa",
+      "categoria": "exportacao",
+      "data": "30/12/2026",
+      "titulo": "Lei europeia antidesmatamento começa a valer hoje",
+      "numero": "7",
+      "legenda_numero": "produtos sob a nova regra da UE",
+      "itens": [
+        "Inclui gado, soja, café, cacau e madeira",
+        "Exige provar que a área não foi desmatada após 2020",
+        "Pequenas empresas: prazo até 30/06/2027"
+      ],
+      "fonte": "Comissão Europeia / Gazeta Mercantil",
+      "foto_busca": "brinco bovino rastreabilidade",
+      "foto_busca_alternativas": [
+        "cattle ear tag Brazil",
+        "gado com brinco",
+        "soja colheita Brasil"
+      ]
+    },
+    {
+      "id": "02-chuva-janeiro",
+      "categoria": "clima",
+      "data": "30/12/2026",
+      "titulo": "Janeiro deve ter chuva acima da média no Nordeste",
+      "numero": "+2 °C",
+      "legenda_numero": "calor acima da média em áreas do NE",
+      "itens": [
+        "Mais chuva no centro do Matopiba e no centro-sul da BA",
+        "Sertão da Paraíba pode ter chuva irregular",
+        "Atenção ao estresse hídrico e às doenças nas lavouras"
+      ],
+      "fonte": "Inmet",
+      "foto_busca": "chuva sertão nordestino",
+      "foto_busca_alternativas": [
+        "açude cheio Nordeste",
+        "chuva caatinga",
+        "céu de chuva Bahia"
+      ]
+    },
+    {
+      "id": "03-boi-gordo",
+      "categoria": "bovino",
+      "data": "30/12/2026",
+      "titulo": "Arroba do boi gordo sobe na reta final do ano",
+      "numero": "R$ 397,35",
+      "legenda_numero": "por arroba · Cepea, 29/12",
+      "itens": [
+        "Alta de 0,34% no dia; dezembro ainda recua 0,19%",
+        "Frigoríficos voltaram às compras para janeiro",
+        "Em MT, reajustes de até R$ 15 por arroba"
+      ],
+      "fonte": "Cepea/Esalq · Canal Rural",
+      "foto_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Nelore_1%C2%BA_Zurita_-_EMAPA_020307_REFON_14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credito_foto": "Foto: Jose Reynaldo da Fonseca / Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    {
+      "id": "04-exportacoes-nordeste",
+      "categoria": "exportacao",
+      "data": "30/12/2026",
+      "titulo": "Exportações do agro nordestino crescem 14,1% em 2026",
+      "numero": "US$ 8,85 bi",
+      "legenda_numero": "exportados pelo agro do NE até novembro",
+      "itens": [
+        "34,3% de tudo que a região exportou",
+        "Soja lidera; algodão e frutas também crescem",
+        "Total do Nordeste: US$ 25,8 bilhões (+10,2%)"
+      ],
+      "fonte": "Etene / Banco do Nordeste",
+      "foto_busca": "soja oeste baiano",
+      "foto_busca_alternativas": [
+        "colheita de soja Bahia",
+        "Luís Eduardo Magalhães soja",
+        "plantação de soja Brasil"
+      ]
+    },
+    {
+      "id": "05-ovinos-embrapa",
+      "categoria": "inovacao",
+      "data": "30/12/2026",
+      "titulo": "Pesquisa da Embrapa reduz em 58% a morte de ovinos no semiárido",
+      "numero": "-58%",
+      "legenda_numero": "na mortalidade dos rebanhos estudados",
+      "itens": [
+        "Vermífugo na hora certa + suplemento mineral diário",
+        "100 propriedades na Bahia e em Pernambuco",
+        "Ovos de parasitas nas fezes caíram 83,4%"
+      ],
+      "fonte": "Embrapa / Projeto Supera São Francisco",
+      "foto_busca": "ovinos Santa Inês",
+      "foto_busca_alternativas": [
+        "ovelhas caatinga",
+        "rebanho de ovinos Nordeste",
+        "sheep Brazil semiarid"
+      ]
+    }
+  ]
+}

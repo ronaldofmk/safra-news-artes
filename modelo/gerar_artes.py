@@ -27,6 +27,7 @@ CATEGORIAS = {
     "inovacao":     {"nome": "INOVAÇÃO NO AGRO",   "cor": "#2FBF71", "icone": "💡"},
     "curiosidade":  {"nome": "VOCÊ SABIA?",        "cor": "#F2B632", "icone": "🤔"},
     "safra":        {"nome": "SAFRA & GRÃOS",      "cor": "#2FBF71", "icone": "🌽"},
+    "exportacao":   {"nome": "EXPORTAÇÃO",         "cor": "#2FBF71", "icone": "🚢"},
     "agenda":       {"nome": "AGENDA DO AGRO",     "cor": "#2FBF71", "icone": "📅"},
     "resumo":       {"nome": "RESUMO DA SEMANA",   "cor": "#3FA7D6", "icone": "📰"},
 }
