@@ -14,13 +14,13 @@
         "Pequenas empresas: prazo até 30/06/2027"
       ],
       "fonte": "Comissão Europeia / Gazeta Mercantil",
-      "foto_busca": "brinco bovino rastreabilidade",
+      "foto_busca": "desmatamento Amazônia",
       "foto_busca_alternativas": [
-        "cattle ear tag Brazil",
-        "gado com brinco",
-        "soja colheita Brasil"
-      ],
-      "foto_escolha": 1
+        "deforestation Amazon aerial",
+        "desmatamento Ibama",
+        "área desmatada floresta",
+        "queimada desmatamento Brasil"
+      ]
     },
     {
       "id": "02-chuva-janeiro",
@@ -35,15 +35,13 @@
         "Atenção ao estresse hídrico e às doenças nas lavouras"
       ],
       "fonte": "Inmet",
-      "foto_busca": "chuva sertão nordestino",
+      "foto_busca": "açude sangrando",
       "foto_busca_alternativas": [
-        "açude cheio Nordeste",
-        "chuva caatinga",
-        "céu de chuva Bahia"
-      ],
-      "foto_escolha": 4,
-      "foto_posicao": "center",
-      "foto_subir": 420
+        "chuva no sertão",
+        "nuvem de chuva Nordeste",
+        "temporal sertão",
+        "rain storm northeast Brazil"
+      ]
     },
     {
       "id": "03-boi-gordo",
@@ -98,14 +96,13 @@
         "Ovos de parasitas nas fezes caíram 83,4%"
       ],
       "fonte": "Embrapa / Projeto Supera São Francisco",
-      "foto_busca": "ovinos Santa Inês",
+      "foto_busca": "ovelha Santa Inês",
       "foto_busca_alternativas": [
-        "ovelhas caatinga",
-        "rebanho de ovinos Nordeste",
-        "sheep Brazil semiarid"
-      ],
-      "foto_escolha": 2,
-      "foto_posicao": "60% 75%"
+        "Santa Inês sheep",
+        "ovinos Morada Nova",
+        "ovino deslanado",
+        "sheep Brazil"
+      ]
     }
   ],
   "revisao": 2
