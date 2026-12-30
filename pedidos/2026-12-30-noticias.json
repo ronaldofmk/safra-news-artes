@@ -110,7 +110,7 @@
         "White Dorper"
       ],
       "foto_escolha": 3,
-      "foto_posicao": "40% center"
+      "foto_inteira": true
     }
   ],
   "revisao": 3

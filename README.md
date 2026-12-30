@@ -23,6 +23,12 @@ Para cada post o robô gera:
 - `ID.png`: feed (1080×1350);
 - `ID-story.png`: stories (1080×1920), com o conteúdo dentro da área segura do Instagram e o convite "Leia a matéria completa no feed".
 
+## Ajustes de enquadramento
+
+- `foto_posicao`: qual parte da foto aparece (ex.: "15% center").
+- `foto_subir`: sobe a foto em pixels, quando o assunto está na parte de baixo.
+- `foto_inteira`: mostra a foto horizontal inteira no topo da arte (bom para animais e cenas largas); `foto_topo` ajusta a altura.
+
 ## Logo
 
 Dois estilos padrão, escolhidos automaticamente pela claridade do topo da foto:
