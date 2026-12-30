@@ -1,11 +1,11 @@
 {
   "01-eudr-europa": {
-    "credito_foto": "Foto: EPTrilhas / Wikimedia Commons (CC BY 4.0)",
-    "origem_foto": "https://commons.wikimedia.org/wiki/File:A_evolu%C3%A7%C3%A3o_anual_do_desmatamento_na_Amaz%C3%B4nia_Legal.png"
+    "credito_foto": "Foto: Amazônia Real / Wikimedia Commons (CC BY 2.0)",
+    "origem_foto": "https://commons.wikimedia.org/wiki/File:Desmatamento_e_Queimdas_2020_(50223713453).jpg"
   },
   "02-chuva-janeiro": {
-    "credito_foto": "Foto: José Rildo da Nobrega Alencar / Wikimedia Commons (CC BY-SA 3.0)",
-    "origem_foto": "https://commons.wikimedia.org/wiki/File:A%C3%A7ude_do_Jatob%C3%A1_Sangrando_-_Patos_PB.jpg"
+    "credito_foto": "Foto: Fabiotavora / Wikimedia Commons (CC BY-SA 3.0)",
+    "origem_foto": "https://commons.wikimedia.org/wiki/File:Sert%C3%A3o_em_festa.jpg"
   },
   "03-boi-gordo": {
     "credito_foto": "Foto: Jose Reynaldo da Fonseca / Wikimedia Commons (CC BY-SA 3.0)",
@@ -16,7 +16,7 @@
     "origem_foto": "https://commons.wikimedia.org/wiki/File:SojaBrasnorte.jpg"
   },
   "05-ovinos-embrapa": {
-    "credito_foto": "Foto: Agriculturasp / Wikimedia Commons (CC BY 2.0)",
-    "origem_foto": "https://commons.wikimedia.org/wiki/File:Ovinos_Santa_Ines.jpg"
+    "credito_foto": "Foto: Brian Richardson / Wikimedia Commons (CC BY 2.0)",
+    "origem_foto": "https://commons.wikimedia.org/wiki/File:Curious_lambs_in_Brazil.jpg"
   }
 }
