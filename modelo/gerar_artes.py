@@ -214,7 +214,7 @@ def estilo_logo(p, foto):
 def montar_html(p, arroba, foto, credito, formato="feed"):
     cat = CATEGORIAS[p["categoria"]]
     e = html.escape
-    estilo = (f"background-image:url({data_url(foto, 'image/jpeg')});background-position:{p.get('foto_posicao', 'center')};top:-{int(p.get('foto_subir', 0))}px;bottom:{int(p.get('foto_subir', 0))}px" if foto else SEM_FOTO)
+    estilo = (f"background-image:url({data_url(foto, 'image/jpeg')});background-position:{p.get('foto_posicao', 'center')};top:-{int(p.get('foto_subir', 0) * (1.9 if formato == 'story' else 1))}px;bottom:{int(p.get('foto_subir', 0) * (1.9 if formato == 'story' else 1))}px" if foto else SEM_FOTO)
     trocas = {
         "{arquivo_fonte}": data_url((AQUI / "fontes" / "Montserrat.ttf").read_bytes(), "font/ttf"),
         "{cor}": cat["cor"],
