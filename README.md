@@ -11,6 +11,12 @@ Gera as artes dos posts do Instagram do Safra News (1080×1350) com a logo, o mo
    - salva as artes em `artes/<nome-do-pedido>/` com um `creditos.json`.
 3. O endereço público de cada arte (`https://raw.githubusercontent.com/ronaldofmk/safra-news-artes/main/artes/...png`) é enviado ao Buffer, que publica no Instagram.
 
+## Perfil e tom
+
+- `conta/SOBRE-A-CONTA.md`: nicho, público, objetivo e modo de publicação (aprovação).
+- `conta/MEU-TOM.md`: o tom "Jornal do campo" usado em todas as legendas.
+A tarefa semanal lê esses dois arquivos antes de escrever.
+
 ## Formatos gerados
 
 Para cada post o robô gera:
