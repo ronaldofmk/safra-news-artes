@@ -137,7 +137,7 @@ body{width:1080px;height:1350px;font-family:'Montserrat',sans-serif;overflow:hid
 .wm{position:absolute;right:-90px;bottom:150px;width:560px;opacity:.20}
 .top{position:absolute;top:56px;left:0;right:0;text-align:center}
 .top img{height:128px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.5));background:#fff;padding:15px 29px;border-radius:26px}
-body.logo-sem-fundo .top img{height:150px;background:none;padding:0;border-radius:0;filter:drop-shadow(0 3px 10px rgba(0,0,0,.7)) drop-shadow(0 0 2px rgba(0,0,0,.5))}
+body.logo-sem-fundo .top img{height:150px;background:none;padding:0;border-radius:0;filter:drop-shadow(0 3px 10px rgba(0,0,0,.8)) drop-shadow(0 0 3px rgba(0,0,0,.9))}
 .bx{position:absolute;left:80px;right:80px;bottom:70px}
 .k{display:inline-block;background:#2FBF71;color:#16271E;font-weight:800;letter-spacing:4px;font-size:26px;padding:12px 26px;border-radius:8px}
 h1{font-size:{tam_titulo}px;line-height:1.05;font-weight:900;margin:26px 0 22px}
@@ -159,11 +159,11 @@ TEMPLATE_STORY = """<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{width:1080px;height:1920px;font-family:'Montserrat',sans-serif;overflow:hidden;position:relative;background:#0B2A1E;color:#fff}
 .foto{position:absolute;inset:0;background-size:cover;background-position:center}
-.sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 16%,rgba(0,0,0,0) 34%,rgba(10,40,28,.9) 48%,#0B2A1E 100%)}
+.sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 16%,rgba(0,0,0,0) 34%,rgba(10,40,28,.55) 30%,rgba(10,40,28,.93) 42%,#0B2A1E 100%)}
 .wm{position:absolute;right:-110px;bottom:520px;width:640px;opacity:.20}
 .top{position:absolute;top:250px;left:0;right:0;text-align:center}
 .top img{height:150px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.5));background:#fff;padding:18px 34px;border-radius:30px}
-body.logo-sem-fundo .top img{height:176px;background:none;padding:0;border-radius:0;filter:drop-shadow(0 3px 10px rgba(0,0,0,.7)) drop-shadow(0 0 2px rgba(0,0,0,.5))}
+body.logo-sem-fundo .top img{height:176px;background:none;padding:0;border-radius:0;filter:drop-shadow(0 3px 10px rgba(0,0,0,.8)) drop-shadow(0 0 3px rgba(0,0,0,.9))}
 .bx{position:absolute;left:80px;right:80px;bottom:500px}
 .k{display:inline-block;background:#2FBF71;color:#16271E;font-weight:800;letter-spacing:4px;font-size:30px;padding:14px 30px;border-radius:8px}
 h1{font-size:{tam_titulo_story}px;line-height:1.04;font-weight:900;margin:26px 0 22px}
