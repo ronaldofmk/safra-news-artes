@@ -29,6 +29,8 @@ Para cada post o robô gera:
 - `foto_subir`: sobe a foto em pixels, quando o assunto está na parte de baixo.
 - `foto_inteira`: mostra a foto horizontal inteira no topo da arte (bom para animais e cenas largas); `foto_topo` (feed) e `foto_topo_story` (story) ajustam a altura.
 
+- `foto_story`: arquivo de foto só para o Story, quando o corte do feed esconde o assunto.
+
 ## Logo
 
 Dois estilos padrão, escolhidos automaticamente pela claridade do topo da foto:
@@ -38,7 +40,7 @@ Para forçar um deles, use `"logo_estilo": "fundo"` ou `"sem-fundo"` no post.
 
 ## Categorias
 
-`clima`, `chuva`, `preco`, `bovino`, `caprino`, `fruticultura`, `inovacao`, `curiosidade`, `resumo`.
+`clima`, `chuva`, `preco`, `bovino`, `caprino`, `fruticultura`, `inovacao`, `curiosidade`, `resumo`, `regras`, `credito`, `piscicultura`.
 
 ## Regra de ouro das fotos (PRIORIDADE INEGOCIÁVEL)
 

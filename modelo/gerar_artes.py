@@ -29,6 +29,9 @@ CATEGORIAS = {
     "safra":        {"nome": "SAFRA & GRÃOS",      "cor": "#2FBF71", "icone": "🌽"},
     "exportacao":   {"nome": "EXPORTAÇÃO",         "cor": "#2FBF71", "icone": "🚢"},
     "agenda":       {"nome": "AGENDA DO AGRO",     "cor": "#2FBF71", "icone": "📅"},
+    "regras":       {"nome": "LEIS & REGRAS",      "cor": "#2FBF71", "icone": "📜"},
+    "credito":      {"nome": "CRÉDITO RURAL",      "cor": "#2FBF71", "icone": "🏦"},
+    "piscicultura": {"nome": "PISCICULTURA",       "cor": "#2FBF71", "icone": "🐟"},
     "resumo":       {"nome": "RESUMO DA SEMANA",   "cor": "#3FA7D6", "icone": "📰"},
 }
 
@@ -278,7 +281,8 @@ async def main(arq, saida):
             destino = saida / f"{p['id']}.png"
             await pag.screenshot(path=str(destino))
             await pag.set_viewport_size({"width": 1080, "height": 1920})
-            await pag.set_content(montar_html(p, arroba, foto, credito, "story"))
+            foto_st = (raiz / p["foto_story"]).read_bytes() if p.get("foto_story") else foto
+            await pag.set_content(montar_html(p, arroba, foto_st, credito, "story"))
             await pag.wait_for_timeout(400)
             await pag.screenshot(path=str(saida / f"{p['id']}-story.png"))
             creditos[p["id"]] = {"credito_foto": credito, "origem_foto": origem}

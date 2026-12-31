@@ -1,0 +1,26 @@
+{
+  "01-salario-minimo": {
+    "credito_foto": "Foto: Tadeu Jnr / Unsplash (imagem ilustrativa)",
+    "origem_foto": "https://images.unsplash.com/photo-1521140714186-512186ea3d3b?w=1600&q=85&fm=jpg"
+  },
+  "02-cnpj-produtor": {
+    "credito_foto": "Foto: Dácio Camilo / Unsplash (imagem ilustrativa)",
+    "origem_foto": "https://images.unsplash.com/photo-1591732759570-03a6bfc29d43?w=1600&q=85&fm=jpg"
+  },
+  "03-acudes-nordeste": {
+    "credito_foto": "Foto: Marcello Casal Jr / Agência Brasil (CC BY 3.0 br), Sobradinho em 2015",
+    "origem_foto": null
+  },
+  "04-credito-rural": {
+    "credito_foto": "Foto: Aivars Vilks / Unsplash (imagem ilustrativa)",
+    "origem_foto": "https://images.unsplash.com/photo-1784704961408-d898427c69d2?w=1600&q=85&fm=jpg"
+  },
+  "05-tilapia-paulo-afonso": {
+    "credito_foto": "Foto: Saifee Art / Unsplash (imagem ilustrativa)",
+    "origem_foto": null
+  },
+  "06-nordeste-culturas": {
+    "credito_foto": "Foto: Caroline Badran / Unsplash (imagem ilustrativa)",
+    "origem_foto": "https://images.unsplash.com/photo-1764607080323-f9c760408cd3?w=1600&q=85&fm=jpg"
+  }
+}
