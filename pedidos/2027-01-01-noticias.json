@@ -1,0 +1,125 @@
+{
+  "arroba": "@safranews_",
+  "posts": [
+    {
+      "id": "01-salario-minimo",
+      "categoria": "preco",
+      "data": "01/01/2027",
+      "titulo": "Salário mínimo de R$ 1.743 começa a valer hoje",
+      "numero": "+7,53%",
+      "legenda_numero": "de reajuste sobre os R$ 1.621 de 2026",
+      "itens": [
+        "Vale para o trabalhador do campo com carteira",
+        "Aposentadoria no piso do INSS também sobe",
+        "Valor por dia: R$ 58,10"
+      ],
+      "fonte": "Agência Senado · Decreto nº 13.219",
+      "foto_busca": "trabalhador rural Pernambuco",
+      "foto_busca_alternativas": [
+        "cortador de cana Alagoas",
+        "colheita manual agricultor Brasil",
+        "agricultora roça Nordeste"
+      ]
+    },
+    {
+      "id": "02-cnpj-produtor",
+      "categoria": "resumo",
+      "data": "01/01/2027",
+      "titulo": "Produtor que fatura até R$ 3,6 milhões não precisa de CNPJ",
+      "numero": "2028",
+      "legenda_numero": "dispensa vale até 31 de dezembro",
+      "itens": [
+        "Vale para pessoa física fora do IBS e da CBS",
+        "Acima disso, prazo vai até 28/02/2027",
+        "Cobrança dos novos tributos começa em março"
+      ],
+      "fonte": "Receita Federal · CGIBS · Canal Rural",
+      "foto_busca": "agricultor familiar Brasil",
+      "foto_busca_alternativas": [
+        "agricultura familiar Bahia",
+        "agricultor horta Ceará",
+        "produtor rural plantação Brasil"
+      ]
+    },
+    {
+      "id": "03-acudes-nordeste",
+      "categoria": "clima",
+      "data": "02/01/2027",
+      "titulo": "Nordeste tem 114 açudes com menos de 20% da água",
+      "numero": "41%",
+      "legenda_numero": "é o volume médio guardado na região",
+      "itens": [
+        "Eram 43% no fim de novembro",
+        "Sobradinho está com 53,4% do volume útil",
+        "El Niño deve seguir até março"
+      ],
+      "fonte": "ANA · Painel El Niño nº 7",
+      "foto_busca": "Seca em Sobradinho",
+      "foto_busca_alternativas": [
+        "Açude Coremas Fevereiro de 2017",
+        "Açude Engenheiro Arcoverde Janeiro de 2017"
+      ]
+    },
+    {
+      "id": "04-credito-rural",
+      "categoria": "resumo",
+      "data": "02/01/2027",
+      "titulo": "Regra do desmatamento no crédito rural é adiada",
+      "numero": "6 de abril",
+      "legenda_numero": "é a nova data para imóveis acima de 15 módulos",
+      "itens": [
+        "De 4 a 15 módulos: 1º de julho de 2027",
+        "Até 4 módulos: 3 de janeiro de 2028",
+        "Banco vai checar desmate após 31/07/2019"
+      ],
+      "fonte": "Ministério da Agricultura · CMN",
+      "foto_busca": "soja floresta desmatamento aérea",
+      "foto_busca_alternativas": [
+        "soybean field forest edge Brazil aerial",
+        "desmatamento cerrado Bahia",
+        "Matopiba soja cerrado"
+      ]
+    },
+    {
+      "id": "05-tilapia-paulo-afonso",
+      "categoria": "inovacao",
+      "data": "03/01/2027",
+      "titulo": "Tilápia de Paulo Afonso já pode ser vendida em todo o Brasil",
+      "numero": "30 t",
+      "legenda_numero": "de filé vendidas para a merenda em 2026",
+      "itens": [
+        "Associação do povoado Xingozinho ganhou o selo Sisbi",
+        "Meta é chegar a 5 toneladas de filé por dia",
+        "Investimento de cerca de R$ 2 milhões"
+      ],
+      "fonte": "CAR / Governo da Bahia",
+      "foto_busca": "tilápia piscicultura Brasil",
+      "foto_busca_alternativas": [
+        "tilapia Oreochromis niloticus",
+        "tanques-rede rio São Francisco",
+        "tilapia fish harvest"
+      ]
+    },
+    {
+      "id": "06-nordeste-culturas",
+      "categoria": "curiosidade",
+      "data": "03/01/2027",
+      "titulo": "De cada 100 melões do Brasil, 98 vêm do Nordeste",
+      "numero": "6",
+      "legenda_numero": "culturas têm mais de 80% da produção na região",
+      "itens": [
+        "Sisal: 100% · Castanha de caju: 99,6%",
+        "Fava: 99,4% · Mamona: 95,6%",
+        "Manga: 82,1%"
+      ],
+      "fonte": "Sudene, com dados do IBGE (2024)",
+      "foto_busca": "melão amarelo",
+      "foto_busca_alternativas": [
+        "melon field Brazil",
+        "Cucumis melo plantação",
+        "melão Mossoró",
+        "canary melon"
+      ]
+    }
+  ]
+}
